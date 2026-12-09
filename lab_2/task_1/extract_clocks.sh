@@ -1,6 +1,6 @@
 #!/bin/bash
 
-PCAP="/tmp/capture-6.pcap"
+PCAP="/tmp/capture-6_p.pcap"
 
 # Capture the clocks: stream, time, tsval
 tshark  -r "$PCAP" -Y "ip.src == 198.51.100.7 && tcp.options.timestamp.tsval"  \
